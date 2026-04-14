@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "920843764217",
+    "project_id": "konai-34cde",
+    "storage_bucket": "konai-34cde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920843764217:android:d66a47e2c9a306366d3d28",
+        "android_client_info": {
+          "package_name": "com.konai.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "920843764217-esgp757nt1q3s5srjvr0sqlbrqvf88i9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcVyVn60PopCCar8l7EJRSnrZaM7Vla58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "920843764217-esgp757nt1q3s5srjvr0sqlbrqvf88i9.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

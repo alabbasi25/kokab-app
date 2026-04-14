@@ -1,0 +1,33 @@
+# ═══════════════════════════════════════════════════════════
+# render.yaml — إعدادات Render للنشر التلقائي
+# ═══════════════════════════════════════════════════════════
+services:
+  - type: web
+    name: kokab-backend
+    runtime: node
+    region: frankfurt
+    plan: free
+
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+
+    healthCheckPath: /health
+    autoDeploy: true
+
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: FIREBASE_PROJECT_ID
+        value: konai-34cde
+      - key: FIREBASE_CLIENT_EMAIL
+        value: firebase-adminsdk-fbsvc@konai-34cde.iam.gserviceaccount.com
+      # ⚠️ أضف FIREBASE_PRIVATE_KEY و GEMINI_API_KEY يدوياً في Render Dashboard
+      # (لا تضعهما في هذا الملف لأنه يُرفع على GitHub)
+      - key: FIREBASE_PRIVATE_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CLIENT_URL
+        value: "*"
